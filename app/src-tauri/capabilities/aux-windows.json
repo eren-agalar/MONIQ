@@ -1,0 +1,15 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "aux-windows",
+  "description": "Overlay ve Compact pencereleri: olay dinleme, sürükleme, konum/boyut, her zaman üstte, tıklama geçirgenliği, kapatma",
+  "windows": ["overlay", "compact"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-set-ignore-cursor-events"
+  ]
+}

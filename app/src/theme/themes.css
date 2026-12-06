@@ -1,0 +1,111 @@
+/* Tema renkleri: uygulamadaki tüm renkler yalnızca buradaki değişkenlerden gelir.
+   Marka rengi (logo yeşili #9de511) logoda; arayüz paleti yalnızca bu dosyadan değişir.
+   Temalar referans uygulamanın tema adlarına karşılık gelir; tonlar MONIQ'e aittir. */
+
+:root,
+[data-theme="classic"] {
+  --bg: #ffffff;
+  --fg: #1b1b1b;
+  --fg-muted: #6b6b6b;
+  --chrome-bg: #f3f3f3;
+  --chrome-fg: #1b1b1b;
+  --border: #d4d4d4;
+  --header-bg: #f7f7f7;
+  --header-fg: #333333;
+  --branch-fg: #1b1b1b;
+  --device-bg: #eef3f9;
+  --row-alt: #ffffff;
+  --row-stripe: #f6f6f6;
+  --row-hover: #f0f5fb;
+  --select-bg: #cce4f7;
+  --select-fg: #000000;
+  --focus-ring: #4a8fd6;
+  --accent: #2f74c0;
+  --accent-fg: #ffffff;
+  --stale-fg: #a0a0a0;
+  --warn-fg: #9a5b00;
+  --banner-bg: #fff4ce;
+  --banner-fg: #4a3800;
+  --icon-fg: #4f6f91;
+  --menu-bg: #ffffff;
+  --menu-hover: #e5eef8;
+  --input-bg: #ffffff;
+  --off-fg: #c42b1c;
+  --changed-fg: #0b6a0b;
+  /* Mini Overlay: zemin rengi (opaklık ayardan), yazı ve soluk yazı */
+  --ov-bg-rgb: 16 18 22;
+  --ov-fg: #f2f2f2;
+  --ov-dim: #9a9a9a;
+  --spark: #2f74c0;
+}
+
+[data-theme="grey-purple"] {
+  --bg: #fafafa;
+  --chrome-bg: #e6e5ea;
+  --header-bg: #dcdae3;
+  --device-bg: #ebe8f2;
+  --row-hover: #f1eef7;
+  --select-bg: #d6cdea;
+  --focus-ring: #6a4fa3;
+  --accent: #6a4fa3;
+  --icon-fg: #6a4fa3;
+  --menu-hover: #ebe6f5;
+}
+
+[data-theme="grey-orange"] {
+  --bg: #fafafa;
+  --chrome-bg: #e8e6e3;
+  --header-bg: #dfdcd8;
+  --device-bg: #f4ece4;
+  --row-hover: #f7f0ea;
+  --select-bg: #f3d6bd;
+  --focus-ring: #c4692a;
+  --accent: #c4692a;
+  --icon-fg: #b25f25;
+  --menu-hover: #f6e8dc;
+}
+
+[data-theme="blue"] {
+  --bg: #f7fafd;
+  --chrome-bg: #dde7f2;
+  --header-bg: #cfdcea;
+  --device-bg: #e3edf8;
+  --row-hover: #e9f1fa;
+  --select-bg: #b9d3ee;
+  --focus-ring: #1f5f9e;
+  --accent: #1f5f9e;
+  --icon-fg: #1f5f9e;
+  --menu-hover: #dbe8f6;
+}
+
+[data-theme="dark"] {
+  --bg: #1e1f22;
+  --fg: #e3e3e3;
+  --fg-muted: #9a9a9a;
+  --chrome-bg: #2a2b2f;
+  --chrome-fg: #e3e3e3;
+  --border: #3a3b40;
+  --header-bg: #26272b;
+  --header-fg: #cfcfcf;
+  --branch-fg: #f0f0f0;
+  --device-bg: #262a31;
+  --row-alt: #1e1f22;
+  --row-stripe: #232428;
+  --row-hover: #2a2e35;
+  --select-bg: #2e4a6b;
+  --select-fg: #ffffff;
+  --focus-ring: #5b9be0;
+  --accent: #4f8fd8;
+  --accent-fg: #ffffff;
+  --stale-fg: #6f6f6f;
+  --warn-fg: #e0b25a;
+  --banner-bg: #3b3420;
+  --banner-fg: #f0dfae;
+  --icon-fg: #8fb4dc;
+  --menu-bg: #2a2b2f;
+  --menu-hover: #36404d;
+  --input-bg: #1e1f22;
+  --off-fg: #ff6b5e;
+  --changed-fg: #7fd67f;
+  --spark: #5b9be0;
+}

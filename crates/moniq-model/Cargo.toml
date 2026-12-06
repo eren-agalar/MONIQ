@@ -1,0 +1,9 @@
+[package]
+name = "moniq-model"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MONIQ ortak veri modeli"
+
+[dependencies]
+serde.workspace = true

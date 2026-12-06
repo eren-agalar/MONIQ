@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = ["crates/moniq-model", "crates/moniq-core", "crates/moniq-ipc", "crates/moniq-service", "crates/moniq-probe", "app/src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[workspace.dependencies]
+moniq-model = { path = "crates/moniq-model" }
+moniq-core = { path = "crates/moniq-core" }
+moniq-ipc = { path = "crates/moniq-ipc" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = "0.101"
+windows-service = "0.8"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

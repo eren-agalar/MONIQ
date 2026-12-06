@@ -1,0 +1,72 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "MONIQ",
+  "version": "0.1.0",
+  "identifier": "com.moniq.app",
+  "build": {
+    "devUrl": "http://localhost:1430",
+    "frontendDist": "../dist",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "MONIQ",
+        "width": 600,
+        "height": 760,
+        "minWidth": 380,
+        "minHeight": 300,
+        "visible": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ],
+    "copyright": "Copyright (C) 2026 MONIQ",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../../LICENSE",
+    "shortDescription": "Donanım sensör izleme",
+    "resources": {
+      "../../target/release/moniq-service.exe": "moniq-service.exe",
+      "../../target/lhm-bridge/*": "lhm-bridge/",
+      "../../THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt",
+      "../../LICENSE": "LICENSE.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "perMachine",
+        "languages": [
+          "English",
+          "Turkish"
+        ],
+        "displayLanguageSelector": false,
+        "installerHooks": "installer/hooks.nsh"
+      }
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IENDREREMUNEQUNEQ0M0MjQKUldRa3hOeXN6ZEhkeksvRHBMTXBhTUszajZUTS9QaWhaV1lhUE9ka2R0U1l1OXdSUmVWNWFjNHMK",
+      "endpoints": [
+        "https://github.com/eren-agalar/MONIQ/releases/latest/download/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}

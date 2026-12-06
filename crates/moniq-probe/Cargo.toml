@@ -1,0 +1,12 @@
+[package]
+name = "moniq-probe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MONIQ donanim algilama CLI araci"
+
+[dependencies]
+moniq-model.workspace = true
+moniq-core.workspace = true
+moniq-ipc.workspace = true
+serde_json.workspace = true

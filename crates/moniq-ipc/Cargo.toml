@@ -1,0 +1,11 @@
+[package]
+name = "moniq-ipc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MONIQ servis-arayuz IPC protokolu"
+
+[dependencies]
+moniq-model.workspace = true
+serde.workspace = true
+serde_json.workspace = true
